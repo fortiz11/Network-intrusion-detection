@@ -226,32 +226,6 @@ The following results were obtained using the original UNSW-NB15 testing dataset
 - Increasing attack detection sensitivity introduced additional false positives.
 - Greater model complexity did not necessarily result in better overall classification performance.
 
-## Visualizations
-
-The project includes visualizations for:
-
-- Normal and malicious traffic distribution.
-- Class distribution before and after duplicate removal.
-- Attack category distribution.
-- Neural network training and validation accuracy.
-- Neural network training and validation loss.
-- Neural network confusion matrix.
-- Classification threshold performance.
-- Final model performance comparison.
-
-## Tools and Technologies
-
-- Python
-- Jupyter Notebook
-- Google Colab
-- Visual Studio Code
-- pandas
-- NumPy
-- scikit-learn
-- Matplotlib
-- TensorFlow
-- Keras
-- Git and GitHub
 
 ## Project Limitations
 
